@@ -18,6 +18,15 @@ In some matches a golden key hangs in the goal. Score through it to take it; thr
 dribble or celebration. Keys are earned by playing. If you miss one, you may be offered a video to get it back. Keys and
 boxes are never sold.
 
+## "No connection"
+
+The game needs an internet connection. If this window opens, your match waits and nothing is lost:
+
+- Check Wi-Fi or cellular data, and that airplane mode is off.
+- Cellular data may be off for this game only: iOS Settings › Apps › Wonderkick › Cellular Data (called Mobile Data in some
+  countries).
+- Tap **Try again**. The window closes by itself as soon as the connection is back.
+
 ## No Ads
 
 - To buy it: tap the gear at the top left of the main screen, then **No Ads**.
@@ -28,8 +37,7 @@ boxes are never sold.
 
 ## Progress and language
 
-Progress is saved on your device only; there is no account and no cloud save. The game works without an internet
-connection. It is in English. All clubs, players and competitions are fictional.
+Progress is saved on your device only; there is no account and no cloud save. The game is in English. All clubs, players and competitions are fictional.
 
 ---
 
@@ -53,6 +61,14 @@ Bazı maçlarda kalede altın bir anahtar asılıdır. Golü oradan geçirirsen 
 ya da sevinç çıkan bir kutu açar. Anahtarlar oynayarak kazanılır. Kaçırdığın anahtarı geri almak için bir video
 önerilebilir. Anahtar ve kutu parayla satılmaz.
 
+## "No connection" penceresi
+
+Oyun internet bağlantısı ister. Bu pencere açılırsa maçın bekler, hiçbir şey kaybolmaz:
+
+- Wi-Fi'yi ya da mobil veriyi, uçak modunun kapalı olduğunu kontrol et.
+- Mobil veri yalnız bu oyun için kapalı olabilir: iOS Ayarları › Uygulamalar › Wonderkick › Mobil Veri.
+- **Try again** düğmesine dokun. Bağlantı gelince pencere kendiliğinden kapanır.
+
 ## No Ads (reklamları kaldırma)
 
 - Satın almak için: ana ekranda sol üstteki dişliye, sonra **No Ads** düğmesine dokun.
@@ -63,5 +79,5 @@ ya da sevinç çıkan bir kutu açar. Anahtarlar oynayarak kazanılır. Kaçırd
 
 ## İlerleme ve dil
 
-İlerleme yalnız cihazında saklanır; hesap ve bulut kaydı yok. Oyun internet olmadan da oynanır. Dili İngilizcedir. Bütün
+İlerleme yalnız cihazında saklanır; hesap ve bulut kaydı yok. Oyunun dili İngilizcedir. Bütün
 kulüpler, oyuncular ve organizasyonlar kurgudur.
